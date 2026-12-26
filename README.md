@@ -21,13 +21,13 @@ A browser digital twin of a bridge coordinate measuring machine (CMM), by Abdel-
 
 The public page is one `index.html`. Everything is inside the file, so it also runs offline: download it and open it.
 
-**Overall view**, with the probe measuring the gearbox housing
+**The machine from the left**
 
-![The complete measuring machine seen from the front left](images/machine-overall.jpg)
+![3D model of the complete measuring machine, seen from the front left](images/machine-left.png)
 
-**Front view**, with the bridge, the stylus rack and the screen
+**The machine from the right**
 
-![The measuring machine seen from the front](images/machine-front.jpg)
+![3D model of the complete measuring machine, seen from the front right](images/machine-right.png)
 
 ## What is in this build
 
